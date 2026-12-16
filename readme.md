@@ -81,6 +81,7 @@ A curation of WebAssembly resources, projects, and communities.
 - [WASI](https://github.com/WebAssembly/WASI) - WebAssembly system interface.
 - [Vedaksha](https://github.com/arthiqlabs/vedaksha) - Rust astronomical ephemeris and Vedic computation library shipping a zero-data WebAssembly package for browsers and edge runtimes.
 - [SpriteStudio Player for wgpu](https://github.com/cri-middleware/SSPlayerForWgpu) - Rust player for SpriteStudio animations, shipped to the browser as a WebAssembly package that renders with WebGPU (an npm package and a `<ss-player-webgpu>` element).
+- [BTC Migration Kit](https://github.com/btcmigrationkit/btc-migration-kit) - Rust library for Bitcoin wallets, also shipped as a WebAssembly module on npm (`@btcmigrationkit/wasm`), that classifies addresses and outputs under BIP 362 by whether the chain already shows their public key.
 
 ### Tools
 
@@ -95,6 +96,8 @@ A curation of WebAssembly resources, projects, and communities.
 - [COOP/COEP Header Checker](https://evonx.ai/tools/cross-origin-isolation-checker) - Paste a page's response headers to see why SharedArrayBuffer and Wasm threads are unavailable, and copy COOP/COEP config for Nginx, Apache, Netlify, Vercel, Express, Vite or Next.js.
 - [Offline GIF Editor](https://offlinegifeditor.com/) - 100% client-side browser GIF editor, Discord/Slack compressor (gifsicle-wasm), background remover, and WebCodecs MP4/WebP converter with zero uploads.
 - [VeilPress](https://lukaslabs.top/veilpress/) - Client-side forensic PDF redaction, self-hosted Tesseract WebAssembly OCR, Auto-PII scrubbing, and Bates exhibit stamping running 100% locally in browser RAM with zero uploads.
+- [ZeroLog Proxy Converter](https://github.com/ZerologCH/proxy-converter) - In-browser Rust/WebAssembly reverse proxy, API gateway, and Kubernetes Ingress/Gateway API config converter supporting 12 platforms (including NGINX, HAProxy, Caddy, Traefik, Envoy, Kong, APISIX, F5 BIG-IP, and NetScaler) with security-loss diagnostics.
+- [takhrij](https://codercor.github.io/takhrij/) - Offline Rust-to-WebAssembly verification engine for Arabic scriptural citations (Quranic ayat, canonical hadith, and fabricated attribution advisories) compiled into a ~4.0 MB `.wasm` binary running 100% client-side.
 
 ### Frameworks
 
