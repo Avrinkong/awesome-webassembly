@@ -94,6 +94,7 @@ A curation of WebAssembly resources, projects, and communities.
 - [Free Image Compressor](https://free-image-compressor.web-free.site/) - Batch image compressor and converter running client-side with jSquash WebAssembly codecs (MozJPEG, WebP, AVIF, JPEG XL, OxiPNG), with resizing and ZIP download; images are not uploaded.
 - [COOP/COEP Header Checker](https://evonx.ai/tools/cross-origin-isolation-checker) - Paste a page's response headers to see why SharedArrayBuffer and Wasm threads are unavailable, and copy COOP/COEP config for Nginx, Apache, Netlify, Vercel, Express, Vite or Next.js.
 - [Offline GIF Editor](https://offlinegifeditor.com/) - 100% client-side browser GIF editor, Discord/Slack compressor (gifsicle-wasm), background remover, and WebCodecs MP4/WebP converter with zero uploads.
+- [VeilPress](https://lukaslabs.top/veilpress/) - Client-side forensic PDF redaction, self-hosted Tesseract WebAssembly OCR, Auto-PII scrubbing, and Bates exhibit stamping running 100% locally in browser RAM with zero uploads.
 
 ### Frameworks
 
